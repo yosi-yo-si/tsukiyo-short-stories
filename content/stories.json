@@ -3158,5 +3158,121 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-11-29",
+    "title": "惜しかった、と言った",
+    "category": "科学",
+    "path": "stories/2026-11-29/",
+    "notionPageId": "42712bbb-9587-81d6-ae6d-ed2194b327c2",
+    "notionLastEditedTime": "2026-11-29T10:04:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "14",
+        "name": "節制",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "05",
+        "name": "教皇",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "20",
+        "name": "審判",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-11-29",
+    "title": "熱は、なかったんか",
+    "category": "経済",
+    "path": "stories/2026-11-29-2/",
+    "notionPageId": "42712bbb-9587-8198-a71f-f2288f57abb2",
+    "notionLastEditedTime": "2026-11-29T10:04:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "15",
+        "name": "悪魔",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "10",
+        "name": "運命の輪",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "03",
+        "name": "女帝",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-11-29",
+    "title": "泣きそう、とは書かなかった",
+    "category": "社会",
+    "path": "stories/2026-11-29-3/",
+    "notionPageId": "42612bbb-9587-8130-959e-cec071ddcd77",
+    "notionLastEditedTime": "2026-11-29T10:04:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "21",
+        "name": "世界",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "00",
+        "name": "愚者",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "04",
+        "name": "皇帝",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-11-29",
+    "title": "中には、だれかいますか",
+    "category": "科学",
+    "path": "stories/2026-11-29-4/",
+    "notionPageId": "42612bbb-9587-8128-bf63-c034f80fb08f",
+    "notionLastEditedTime": "2026-11-29T10:04:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "21",
+        "name": "世界",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "02",
+        "name": "女教皇",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "07",
+        "name": "戦車",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
