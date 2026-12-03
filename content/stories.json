@@ -3448,5 +3448,179 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-04",
+    "title": "もっかい、と娘が言った",
+    "category": "国際",
+    "path": "stories/2026-12-04/",
+    "notionPageId": "42b12bbb-9587-81ee-8244-f2db5b00a00a",
+    "notionLastEditedTime": "2026-12-03T19:43:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "00",
+        "name": "愚者",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "12",
+        "name": "吊るされた男",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "20",
+        "name": "審判",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-04",
+    "title": "夜中に新聞が来るぞ",
+    "category": "文化",
+    "path": "stories/2026-12-04-2/",
+    "notionPageId": "42b12bbb-9587-81b6-932d-f95b4442a2de",
+    "notionLastEditedTime": "2026-12-03T19:43:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "12",
+        "name": "吊るされた男",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "08",
+        "name": "力",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "14",
+        "name": "節制",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-04",
+    "title": "来年も、やるからな",
+    "category": "地域",
+    "path": "stories/2026-12-04-3/",
+    "notionPageId": "42a12bbb-9587-8118-b746-ecd0e6b03f02",
+    "notionLastEditedTime": "2026-12-03T19:43:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "20",
+        "name": "審判",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "15",
+        "name": "悪魔",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "13",
+        "name": "死神",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-04",
+    "title": "最初のやつも、入れといてくれ",
+    "category": "科学",
+    "path": "stories/2026-12-04-4/",
+    "notionPageId": "42a12bbb-9587-8121-9a10-ebcc32281b17",
+    "notionLastEditedTime": "2026-12-03T19:43:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "13",
+        "name": "死神",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "10",
+        "name": "運命の輪",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "20",
+        "name": "審判",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-04",
+    "title": "大リーグでもやってる",
+    "category": "その他",
+    "path": "stories/2026-12-04-5/",
+    "notionPageId": "42a12bbb-9587-8156-b84d-ea39c8d4fe81",
+    "notionLastEditedTime": "2026-12-03T19:43:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "07",
+        "name": "戦車",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "12",
+        "name": "吊るされた男",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "15",
+        "name": "悪魔",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-04",
+    "title": "普通になるだけ",
+    "category": "経済",
+    "path": "stories/2026-12-04-6/",
+    "notionPageId": "42912bbb-9587-81af-a5a0-ce9c695bba21",
+    "notionLastEditedTime": "2026-12-03T19:43:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "13",
+        "name": "死神",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "09",
+        "name": "隠者",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "00",
+        "name": "愚者",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
