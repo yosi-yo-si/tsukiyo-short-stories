@@ -3622,5 +3622,92 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-04",
+    "title": "安心して来てください",
+    "category": "政治",
+    "path": "stories/2026-12-04-7/",
+    "notionPageId": "42c12bbb-9587-819f-a8e1-e2df77be2d14",
+    "notionLastEditedTime": "2026-12-04T09:37:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "00",
+        "name": "愚者",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "13",
+        "name": "死神",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "06",
+        "name": "恋人",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-04",
+    "title": "本日はお日柄もよく",
+    "category": "社会",
+    "path": "stories/2026-12-04-8/",
+    "notionPageId": "42c12bbb-9587-81e0-adbb-c89a68401d4a",
+    "notionLastEditedTime": "2026-12-04T09:37:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "01",
+        "name": "魔術師",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "15",
+        "name": "悪魔",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "17",
+        "name": "星",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-04",
+    "title": "暇なら、棚を手伝え",
+    "category": "経済",
+    "path": "stories/2026-12-04-9/",
+    "notionPageId": "42b12bbb-9587-8183-aeaf-dadc44a12e1d",
+    "notionLastEditedTime": "2026-12-04T09:37:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "03",
+        "name": "女帝",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "10",
+        "name": "運命の輪",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "07",
+        "name": "戦車",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
