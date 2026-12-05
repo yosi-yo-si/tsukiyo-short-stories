@@ -3709,5 +3709,63 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-05",
+    "title": "こいつを、うちにくれ",
+    "category": "社会",
+    "path": "stories/2026-12-05/",
+    "notionPageId": "42d12bbb-9587-819e-9c24-fdfaac3914fb",
+    "notionLastEditedTime": "2026-12-05T04:03:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "06",
+        "name": "恋人",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "16",
+        "name": "塔",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "19",
+        "name": "太陽",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-05",
+    "title": "下から投げる",
+    "category": "その他",
+    "path": "stories/2026-12-05-2/",
+    "notionPageId": "42c12bbb-9587-815f-bb92-f0c4807c8aac",
+    "notionLastEditedTime": "2026-12-05T04:03:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "03",
+        "name": "女帝",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "05",
+        "name": "教皇",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "15",
+        "name": "悪魔",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
