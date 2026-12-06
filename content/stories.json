@@ -3767,5 +3767,121 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-06",
+    "title": "却下、と姉は書いた",
+    "category": "その他",
+    "path": "stories/2026-12-06/",
+    "notionPageId": "42e12bbb-9587-8199-8366-e78fbf4a4bc0",
+    "notionLastEditedTime": "2026-12-06T09:51:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "17",
+        "name": "星",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "19",
+        "name": "太陽",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "06",
+        "name": "恋人",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-06",
+    "title": "ビート板、なし",
+    "category": "科学",
+    "path": "stories/2026-12-06-2/",
+    "notionPageId": "42e12bbb-9587-817f-b47d-e9b064df28ba",
+    "notionLastEditedTime": "2026-12-06T09:51:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "05",
+        "name": "教皇",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "15",
+        "name": "悪魔",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "19",
+        "name": "太陽",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-06",
+    "title": "毎朝七時に一枚載せます",
+    "category": "国際",
+    "path": "stories/2026-12-06-3/",
+    "notionPageId": "42d12bbb-9587-8185-a2a7-ce61ceb95831",
+    "notionLastEditedTime": "2026-12-06T09:51:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "01",
+        "name": "魔術師",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "06",
+        "name": "恋人",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "04",
+        "name": "皇帝",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-06",
+    "title": "留め金は悪うなかった",
+    "category": "地域",
+    "path": "stories/2026-12-06-4/",
+    "notionPageId": "42d12bbb-9587-817f-b0dc-d86fd0059e2d",
+    "notionLastEditedTime": "2026-12-06T09:51:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "03",
+        "name": "女帝",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "13",
+        "name": "死神",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "08",
+        "name": "力",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
