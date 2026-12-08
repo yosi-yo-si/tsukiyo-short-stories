@@ -3970,5 +3970,92 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-08",
+    "title": "お茶くらい、出しますから",
+    "category": "政治",
+    "path": "stories/2026-12-08/",
+    "notionPageId": "43012bbb-9587-810d-8413-e44abd03fb05",
+    "notionLastEditedTime": "2026-12-08T11:58:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "13",
+        "name": "死神",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "00",
+        "name": "愚者",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "15",
+        "name": "悪魔",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-08",
+    "title": "あら、三十二回目",
+    "category": "文化",
+    "path": "stories/2026-12-08-2/",
+    "notionPageId": "43012bbb-9587-8136-8e84-e7066789d8b9",
+    "notionLastEditedTime": "2026-12-08T11:58:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "20",
+        "name": "審判",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "19",
+        "name": "太陽",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "03",
+        "name": "女帝",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-08",
+    "title": "四で、自分を指した",
+    "category": "地域",
+    "path": "stories/2026-12-08-3/",
+    "notionPageId": "42f12bbb-9587-8191-9af2-c82d045d75a5",
+    "notionLastEditedTime": "2026-12-08T11:58:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "04",
+        "name": "皇帝",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "19",
+        "name": "太陽",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "14",
+        "name": "節制",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
