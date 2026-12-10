@@ -4202,5 +4202,34 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-10",
+    "title": "その夜まで、しまってあった",
+    "category": "文化",
+    "path": "stories/2026-12-10-4/",
+    "notionPageId": "43212bbb-9587-8104-b938-c4994c1e47d8",
+    "notionLastEditedTime": "2026-12-10T11:40:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "17",
+        "name": "星",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "14",
+        "name": "節制",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "16",
+        "name": "塔",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
