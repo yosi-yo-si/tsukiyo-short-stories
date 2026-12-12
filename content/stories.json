@@ -4318,5 +4318,63 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-12",
+    "title": "港では、脇にどいてるんだって",
+    "category": "経済",
+    "path": "stories/2026-12-12/",
+    "notionPageId": "43412bbb-9587-812b-886c-d1813bee899e",
+    "notionLastEditedTime": "2026-12-12T04:36:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "15",
+        "name": "悪魔",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "21",
+        "name": "世界",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "10",
+        "name": "運命の輪",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-12",
+    "title": "サル山の前では立ち止まらないでください",
+    "category": "地域",
+    "path": "stories/2026-12-12-2/",
+    "notionPageId": "43312bbb-9587-8189-9e1e-e48dbd2bea32",
+    "notionLastEditedTime": "2026-12-12T04:36:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "07",
+        "name": "戦車",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "19",
+        "name": "太陽",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "17",
+        "name": "星",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
