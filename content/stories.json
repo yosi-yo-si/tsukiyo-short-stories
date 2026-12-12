@@ -4376,5 +4376,34 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-12",
+    "title": "では、賛成の方",
+    "category": "国際",
+    "path": "stories/2026-12-12-3/",
+    "notionPageId": "43412bbb-9587-81ad-a7e2-d374cb313f48",
+    "notionLastEditedTime": "2026-12-12T09:43:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "11",
+        "name": "正義",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "05",
+        "name": "教皇",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "03",
+        "name": "女帝",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
