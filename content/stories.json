@@ -4550,5 +4550,34 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-14",
+    "title": "店で食べるほうの値段",
+    "category": "政治",
+    "path": "stories/2026-12-14-3/",
+    "notionPageId": "43612bbb-9587-81be-a3c5-c4df1f3e2b9c",
+    "notionLastEditedTime": "2026-12-14T10:26:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "16",
+        "name": "塔",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "05",
+        "name": "教皇",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "02",
+        "name": "女教皇",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
