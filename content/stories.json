@@ -4666,5 +4666,92 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-16",
+    "title": "降り方は、あとで考える",
+    "category": "文化",
+    "path": "stories/2026-12-16/",
+    "notionPageId": "43812bbb-9587-81c6-81a0-f575598d44d6",
+    "notionLastEditedTime": "2026-12-16T11:00:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "00",
+        "name": "愚者",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "18",
+        "name": "月",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "20",
+        "name": "審判",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-16",
+    "title": "いま、片づけるとこだ",
+    "category": "社会",
+    "path": "stories/2026-12-16-2/",
+    "notionPageId": "43812bbb-9587-81bf-829c-c9836d21f4de",
+    "notionLastEditedTime": "2026-12-16T11:00:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "08",
+        "name": "力",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "10",
+        "name": "運命の輪",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "15",
+        "name": "悪魔",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-16",
+    "title": "今夜は、一人分しか炊かないよ",
+    "category": "経済",
+    "path": "stories/2026-12-16-3/",
+    "notionPageId": "43712bbb-9587-81f9-9c16-ce0b16e6e21c",
+    "notionLastEditedTime": "2026-12-16T11:00:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "15",
+        "name": "悪魔",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "05",
+        "name": "教皇",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "20",
+        "name": "審判",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
