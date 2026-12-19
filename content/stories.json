@@ -4927,5 +4927,92 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-19",
+    "title": "返事なら、もう叩いた",
+    "category": "経済",
+    "path": "stories/2026-12-19/",
+    "notionPageId": "43b12bbb-9587-817b-b8b3-f861063ae21f",
+    "notionLastEditedTime": "2026-12-19T09:46:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "01",
+        "name": "魔術師",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "05",
+        "name": "教皇",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "21",
+        "name": "世界",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-19",
+    "title": "この家の鍋に、慣れてるから",
+    "category": "社会",
+    "path": "stories/2026-12-19-2/",
+    "notionPageId": "43b12bbb-9587-819c-a0cf-ffbf88e17fc3",
+    "notionLastEditedTime": "2026-12-19T09:46:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "03",
+        "name": "女帝",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "05",
+        "name": "教皇",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "14",
+        "name": "節制",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-19",
+    "title": "異常なし、と書いた日のぶん",
+    "category": "科学",
+    "path": "stories/2026-12-19-3/",
+    "notionPageId": "43a12bbb-9587-814c-bbe3-f293150455e4",
+    "notionLastEditedTime": "2026-12-19T09:45:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "16",
+        "name": "塔",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "00",
+        "name": "愚者",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "04",
+        "name": "皇帝",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
