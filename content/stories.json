@@ -5014,5 +5014,92 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-20",
+    "title": "決めるのは、あなたです",
+    "category": "国際",
+    "path": "stories/2026-12-20/",
+    "notionPageId": "43c12bbb-9587-8170-97f5-cdaecae178b4",
+    "notionLastEditedTime": "2026-12-20T09:44:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "16",
+        "name": "塔",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "08",
+        "name": "力",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "20",
+        "name": "審判",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-20",
+    "title": "お互い、走ってへんことにしとこか",
+    "category": "その他",
+    "path": "stories/2026-12-20-2/",
+    "notionPageId": "43c12bbb-9587-814e-bd47-efd5bdcc1507",
+    "notionLastEditedTime": "2026-12-20T09:44:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "13",
+        "name": "死神",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "09",
+        "name": "隠者",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "15",
+        "name": "悪魔",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-20",
+    "title": "今夜はぬるくても、堪忍して",
+    "category": "社会",
+    "path": "stories/2026-12-20-3/",
+    "notionPageId": "43b12bbb-9587-812c-ad49-c485219d39f8",
+    "notionLastEditedTime": "2026-12-20T09:44:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "06",
+        "name": "恋人",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "07",
+        "name": "戦車",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "10",
+        "name": "運命の輪",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
