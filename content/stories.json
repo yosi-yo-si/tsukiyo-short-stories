@@ -5188,5 +5188,92 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-22",
+    "title": "うちは、こっちで映りよる",
+    "category": "政治",
+    "path": "stories/2026-12-22/",
+    "notionPageId": "43e12bbb-9587-81d7-bcfc-c7d0a6155c8c",
+    "notionLastEditedTime": "2026-12-22T11:32:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "21",
+        "name": "世界",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "16",
+        "name": "塔",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "13",
+        "name": "死神",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-22",
+    "title": "忘れてくれ、と言われたので",
+    "category": "経済",
+    "path": "stories/2026-12-22-2/",
+    "notionPageId": "43e12bbb-9587-8118-9ef2-dada70ceb116",
+    "notionLastEditedTime": "2026-12-22T11:32:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "11",
+        "name": "正義",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "04",
+        "name": "皇帝",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "18",
+        "name": "月",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-22",
+    "title": "メキシコで、打たれてくる",
+    "category": "国際",
+    "path": "stories/2026-12-22-3/",
+    "notionPageId": "43d12bbb-9587-817e-a5e1-e960f0a67c29",
+    "notionLastEditedTime": "2026-12-22T11:32:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "04",
+        "name": "皇帝",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "11",
+        "name": "正義",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "18",
+        "name": "月",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
