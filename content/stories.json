@@ -5275,5 +5275,92 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-23",
+    "title": "待ってろ、と訳した人",
+    "category": "文化",
+    "path": "stories/2026-12-23/",
+    "notionPageId": "43f12bbb-9587-8192-a863-d7a77d10c3f0",
+    "notionLastEditedTime": "2026-12-23T12:20:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "17",
+        "name": "星",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "06",
+        "name": "恋人",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "13",
+        "name": "死神",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-23",
+    "title": "本物だと、機械は言った",
+    "category": "科学",
+    "path": "stories/2026-12-23-2/",
+    "notionPageId": "43f12bbb-9587-8161-aab3-e74be5fa19ef",
+    "notionLastEditedTime": "2026-12-23T12:20:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "21",
+        "name": "世界",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "02",
+        "name": "女教皇",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "14",
+        "name": "節制",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-23",
+    "title": "甘くなかったら、買う",
+    "category": "地域",
+    "path": "stories/2026-12-23-3/",
+    "notionPageId": "43e12bbb-9587-81fe-b9d1-e998e283807e",
+    "notionLastEditedTime": "2026-12-23T12:20:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "06",
+        "name": "恋人",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "03",
+        "name": "女帝",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "10",
+        "name": "運命の輪",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
