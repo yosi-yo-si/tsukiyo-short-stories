@@ -5362,5 +5362,92 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-24",
+    "title": "春までは造船所",
+    "category": "経済",
+    "path": "stories/2026-12-24/",
+    "notionPageId": "44012bbb-9587-8194-94c3-c6c026fe6b25",
+    "notionLastEditedTime": "2026-12-24T09:10:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "20",
+        "name": "審判",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "11",
+        "name": "正義",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "08",
+        "name": "力",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-24",
+    "title": "芭蕉布の結び目",
+    "category": "地域",
+    "path": "stories/2026-12-24-2/",
+    "notionPageId": "44012bbb-9587-8195-a2c4-f74b402e0e46",
+    "notionLastEditedTime": "2026-12-24T09:10:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "20",
+        "name": "審判",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "18",
+        "name": "月",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "11",
+        "name": "正義",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-24",
+    "title": "六時一分まで",
+    "category": "国際",
+    "path": "stories/2026-12-24-3/",
+    "notionPageId": "43f12bbb-9587-814a-bf2a-e5352ee2d727",
+    "notionLastEditedTime": "2026-12-24T09:10:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "20",
+        "name": "審判",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "03",
+        "name": "女帝",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "21",
+        "name": "世界",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
