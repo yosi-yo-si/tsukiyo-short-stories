@@ -5536,5 +5536,92 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-26",
+    "title": "八合目は甥が開ける",
+    "category": "国際",
+    "path": "stories/2026-12-26/",
+    "notionPageId": "44212bbb-9587-8101-b2e3-dbc39ac4cc80",
+    "notionLastEditedTime": "2026-12-26T09:35:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "04",
+        "name": "皇帝",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "10",
+        "name": "運命の輪",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "11",
+        "name": "正義",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-26",
+    "title": "折りたたみ椅子",
+    "category": "社会",
+    "path": "stories/2026-12-26-2/",
+    "notionPageId": "44212bbb-9587-812b-adf3-f18c6a7a7c00",
+    "notionLastEditedTime": "2026-12-26T09:35:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "05",
+        "name": "教皇",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "15",
+        "name": "悪魔",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "00",
+        "name": "愚者",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-26",
+    "title": "くぐる側の元日",
+    "category": "地域",
+    "path": "stories/2026-12-26-3/",
+    "notionPageId": "44112bbb-9587-81b0-8bc6-c92483b6c8ee",
+    "notionLastEditedTime": "2026-12-26T09:35:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "20",
+        "name": "審判",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "03",
+        "name": "女帝",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "07",
+        "name": "戦車",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
