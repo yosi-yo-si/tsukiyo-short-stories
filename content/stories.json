@@ -5623,5 +5623,92 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2026-12-27",
+    "title": "海苔みたいに薄い返事",
+    "category": "経済",
+    "path": "stories/2026-12-27/",
+    "notionPageId": "44312bbb-9587-8183-a15f-ef216e3d4a3c",
+    "notionLastEditedTime": "2026-12-27T11:25:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "09",
+        "name": "隠者",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "19",
+        "name": "太陽",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "21",
+        "name": "世界",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-27",
+    "title": "後ろポケットの角",
+    "category": "地域",
+    "path": "stories/2026-12-27-2/",
+    "notionPageId": "44312bbb-9587-81dd-94f5-c1b625f02048",
+    "notionLastEditedTime": "2026-12-27T11:25:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "00",
+        "name": "愚者",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "11",
+        "name": "正義",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "10",
+        "name": "運命の輪",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2026-12-27",
+    "title": "叔母さんの分も",
+    "category": "その他",
+    "path": "stories/2026-12-27-3/",
+    "notionPageId": "44212bbb-9587-8167-9c7d-e512ef8c9534",
+    "notionLastEditedTime": "2026-12-27T11:25:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "04",
+        "name": "皇帝",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "21",
+        "name": "世界",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "13",
+        "name": "死神",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
