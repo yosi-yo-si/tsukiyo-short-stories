@@ -42,6 +42,7 @@ jobs:
           npm run build
 
       - name: Deploy production site
+        id: cloudflare
         uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -50,6 +51,7 @@ jobs:
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Mark deployed stories as published in Notion
+        id: writeback
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
         run: npm run mark:published
@@ -61,5 +63,7 @@ jobs:
           SYNC_MONITOR_URL: ${{ secrets.SYNC_MONITOR_URL || vars.SYNC_MONITOR_URL }}
           SYNC_MONITOR_TOKEN: ${{ secrets.SYNC_MONITOR_TOKEN }}
           MONITOR_KIND: deploy
+          CLOUDFLARE_OUTCOME: ${{ steps.cloudflare.outcome }}
+          WRITEBACK_OUTCOME: ${{ steps.writeback.outcome }}
           JOB_RESULT: ${{ job.status }}
         run: node scripts/send-sync-report.mjs

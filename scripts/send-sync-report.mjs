@@ -14,6 +14,8 @@ export async function sendReport({ env = process.env, request = fetch } = {}) {
     body: JSON.stringify({
       run_id: env.GITHUB_RUN_ID, attempt: Number(env.GITHUB_RUN_ATTEMPT || 1),
       kind: env.MONITOR_KIND || 'sync', result: env.JOB_RESULT,
+      cloudflare_outcome: env.CLOUDFLARE_OUTCOME,
+      writeback_outcome: env.WRITEBACK_OUTCOME,
       sync_outcome: env.SYNC_OUTCOME || 'complete', report
     })
   });

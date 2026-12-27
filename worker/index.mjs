@@ -86,8 +86,17 @@ export async function recordReport(env, payload) {
       }
     }
   }
-  await setIncident(env, `${kind}-run-failed`, `${kind === 'sync' ? '同期' : '本番配信'}ジョブが ${result} で終了しました。 ${link}`, result !== 'success');
-  await env.STATE.put(`last-report:${kind}`, JSON.stringify({ order, at: Date.now(), result }));
+  const writebackFailed = kind === 'deploy' && payload.cloudflare_outcome === 'success'
+    && payload.writeback_outcome === 'failure';
+  if (kind === 'deploy') {
+    await setIncident(env, 'notion-writeback-failed',
+      `Cloudflareへの公開は成功しました。Notionへの書き戻しだけ失敗しました。 ${link}`, writebackFailed);
+  }
+  const message = kind === 'deploy' && payload.cloudflare_outcome === 'failure'
+    ? 'Cloudflareへの公開に失敗しました。'
+    : `${kind === 'sync' ? '同期' : '本番配信'}ジョブが ${result} で終了しました。`;
+  await setIncident(env, `${kind}-run-failed`, `${message} ${link}`, result !== 'success' && !writebackFailed);
+  await env.STATE.put(`last-report:${kind}`, JSON.stringify({ order, at: Date.now(), result, writebackFailed }));
 }
 
 export async function latestApprovedEdit(env) {
@@ -132,11 +141,13 @@ export async function tick(env, { now = Date.now(), api = githubRequest, approve
     const lastReport = await env.STATE.get(`last-report:${workflow === SYNC ? 'sync' : 'deploy'}`, 'json');
     await setIncident(env, `${workflow}-stuck`, `${workflow} が1時間以上待機・実行中です。`, stuck);
     const failed = run?.status === 'completed' && !['success', 'skipped'].includes(run.conclusion);
-    await setIncident(env, `${workflow === SYNC ? 'sync' : 'deploy'}-run-failed`, `${workflow} が ${run?.conclusion} で終了しました。 ${run?.html_url ?? ''}`, failed);
+    const runOrder = `${String(run?.id).padStart(24, '0')}:${String(run?.run_attempt || 1).padStart(8, '0')}`;
+    const writebackReported = lastReport?.order === runOrder && lastReport.writebackFailed;
+    await setIncident(env, `${workflow === SYNC ? 'sync' : 'deploy'}-run-failed`, `${workflow} が ${run?.conclusion} で終了しました。 ${run?.html_url ?? ''}`, failed && !writebackReported);
     // Catches cancellations, runner loss, checkout failure, and callback delivery failure.
     const missing = run?.status === 'completed' && Date.parse(run.updated_at) >= startedAt
       && now - Date.parse(run.updated_at) > 1800000
-      && (!lastReport || lastReport.order < `${String(run.id).padStart(24, '0')}:${String(run.run_attempt || 1).padStart(8, '0')}`);
+      && (!lastReport || lastReport.order < runOrder);
     await setIncident(env, `${workflow}-callback-missing`, `${workflow} の監視レポートが30分以上届いていません。 ${run?.html_url ?? ''}`, Boolean(missing));
     if (workflow === SYNC) {
       const latestEdit = await approved(env);
