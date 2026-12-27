@@ -160,3 +160,12 @@ test('edits during synchronization and equal timestamps are rechecked, regardles
   await tick(env, { now: start + 1800000, api, approved: async () => start });
   assert.equal(calls.length, 2);
 }));
+
+test('writeback and Cloudflare failures alert independently', async () => withAlerts(async ({ env, alerts }) => {
+  const failure = { kind: 'deploy', attempt: 1, result: 'failure' };
+  await recordReport(env, { ...failure, run_id: '1', cloudflare_outcome: 'success', writeback_outcome: 'failure' });
+  await recordReport(env, { ...failure, run_id: '2', cloudflare_outcome: 'failure', writeback_outcome: 'skipped' });
+  assert.equal(alerts.length, 2);
+  assert.match(alerts[0].text, /Cloudflareへの公開は成功.*Notionへの書き戻しだけ失敗/);
+  assert.match(alerts[1].text, /Cloudflareへの公開に失敗/);
+}));

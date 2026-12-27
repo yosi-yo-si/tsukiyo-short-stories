@@ -1,3 +1,4 @@
+import { notionClient, queryApprovedPages } from "./notion.mjs";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { ROOT, loadJson, writeText } from "./site-lib.mjs";
@@ -19,44 +20,6 @@ async function loadConfig() {
     if (!config[key]) throw new FatalSyncError("CONFIG_INVALID", `automation.config.json に ${key} がありません。`);
   }
   return { token, config };
-}
-
-function notionClient({ token, config }) {
-  const headers = {
-    Authorization: `Bearer ${token}`,
-    "Content-Type": "application/json",
-    "Notion-Version": config.notionVersion
-  };
-  return async function notionRequest(url, init = {}) {
-    const response = await fetch(url, { ...init, headers: { ...headers, ...(init.headers ?? {}) } });
-    const body = await response.json().catch(() => ({}));
-    if (!response.ok) throw new Error(`Notion API ${response.status}: ${body.message ?? response.statusText}`);
-    return body;
-  };
-}
-
-async function queryApprovedPages(notionRequest, config) {
-  const pages = [];
-  let startCursor;
-  do {
-    const body = {
-      page_size: 100,
-      filter: {
-        and: [
-          { property: "公開状態", select: { equals: "公開承認" } },
-          { property: "公開先", select: { equals: config.publishTarget } }
-        ]
-      }
-    };
-    if (startCursor) body.start_cursor = startCursor;
-    const result = await notionRequest(`https://api.notion.com/v1/data_sources/${config.notionDataSourceId}/query`, {
-      method: "POST",
-      body: JSON.stringify(body)
-    });
-    pages.push(...result.results);
-    startCursor = result.has_more ? result.next_cursor : undefined;
-  } while (startCursor);
-  return pages;
 }
 
 function blockFetcher(notionRequest) {
