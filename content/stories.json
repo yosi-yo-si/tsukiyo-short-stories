@@ -6116,5 +6116,121 @@
       }
     ],
     "hasReading": true
+  },
+  {
+    "date": "2027-01-02",
+    "title": "何もしない立ち方",
+    "category": "社会",
+    "path": "stories/2027-01-02/",
+    "notionPageId": "44912bbb-9587-81cf-b6e6-df12db531f80",
+    "notionLastEditedTime": "2027-01-02T09:28:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "14",
+        "name": "節制",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "13",
+        "name": "死神",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "19",
+        "name": "太陽",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2027-01-02",
+    "title": "親は元気です",
+    "category": "国際",
+    "path": "stories/2027-01-02-2/",
+    "notionPageId": "44912bbb-9587-81fc-bd24-d3cf36c0456d",
+    "notionLastEditedTime": "2027-01-02T09:28:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "12",
+        "name": "吊るされた男",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "現在",
+        "number": "10",
+        "name": "運命の輪",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "19",
+        "name": "太陽",
+        "orientation": "逆位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2027-01-02",
+    "title": "継手が鳴る",
+    "category": "経済",
+    "path": "stories/2027-01-02-3/",
+    "notionPageId": "44812bbb-9587-8106-9d45-f00f8814071f",
+    "notionLastEditedTime": "2027-01-02T09:28:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "15",
+        "name": "悪魔",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "12",
+        "name": "吊るされた男",
+        "orientation": "正位置"
+      },
+      {
+        "position": "未来",
+        "number": "10",
+        "name": "運命の輪",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
+  },
+  {
+    "date": "2027-01-02",
+    "title": "空っ風",
+    "category": "その他",
+    "path": "stories/2027-01-02-4/",
+    "notionPageId": "44812bbb-9587-8176-9675-d3917b948529",
+    "notionLastEditedTime": "2027-01-02T09:28:00.000Z",
+    "cards": [
+      {
+        "position": "過去",
+        "number": "13",
+        "name": "死神",
+        "orientation": "正位置"
+      },
+      {
+        "position": "現在",
+        "number": "05",
+        "name": "教皇",
+        "orientation": "逆位置"
+      },
+      {
+        "position": "未来",
+        "number": "08",
+        "name": "力",
+        "orientation": "正位置"
+      }
+    ],
+    "hasReading": true
   }
 ]
